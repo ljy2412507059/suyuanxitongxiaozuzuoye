@@ -1,0 +1,30 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.vite/
+artifacts/
+cache/
+
+# 运行时数据与密钥
+data/
+keys/
+uploads/
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+
+# 临时文件与编辑器缓存
+*.log
+*.tmp
+*.bak
+*.swp
+~$*.docx
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.workbuddy/
